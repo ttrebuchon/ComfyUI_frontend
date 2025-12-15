@@ -16,7 +16,7 @@ This command will:
 First, let's verify the environment:
 
 ```bash
-# Check Node.js version (should be >= 24)
+# Check Node.js version (should be >= 18, v24 recommended)
 node --version
 
 # Check if we're in a git repository
@@ -151,7 +151,7 @@ After running the setup, manually verify:
 
 ## Environment Requirements
 
-- Node.js >= 24
+- Node.js >= 18 (v24 recommended for dev server)
 - Git repository
 - Internet connection for package downloads
 - Available ports (typically 5173 for dev server)

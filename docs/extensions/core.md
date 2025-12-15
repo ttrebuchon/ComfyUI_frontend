@@ -25,7 +25,7 @@ ComfyUI's extension system follows these key principles:
 
 ## Core Extensions List
 
-The following table lists ALL core extensions in the system as of 2025-01-30:
+The following table lists the core extensions in the system:
 
 ### Main Extensions
 
@@ -57,30 +57,10 @@ The following table lists ALL core extensions in the system as of 2025-01-30:
 | widgetInputs.ts | Implements various widget input types | Widgets |
 
 
-### Conditional Lines Subdirectory
-Located in `extensions/core/load3d/conditional-lines/`:
+### Load3D Subdirectory
+Located in `extensions/core/load3d/`:
 
-| File | Description |
-|------|-------------|
-| ColoredShadowMaterial.js | Material for colored shadow rendering |
-| ConditionalEdgesGeometry.js | Geometry for conditional edge rendering |
-| ConditionalEdgesShader.js | Shader for conditional edges |
-| OutsideEdgesGeometry.js | Geometry for outside edge detection |
-
-### Lines2 Subdirectory  
-Located in `extensions/core/load3d/conditional-lines/Lines2/`:
-
-| File | Description |
-|------|-------------|
-| ConditionalLineMaterial.js | Material for conditional line rendering |
-| ConditionalLineSegmentsGeometry.js | Geometry for conditional line segments |
-
-### ThreeJS Override Subdirectory
-Located in `extensions/core/load3d/threejsOverride/`:
-
-| File | Description |
-|------|-------------|
-| OverrideMTLLoader.js | Custom MTL loader with enhanced functionality |
+The load3d directory contains TypeScript modules that enhance the 3D model loading and rendering capabilities.
 
 ## Extension Development
 

@@ -12,7 +12,7 @@ For first-time setup, use the Claude command:
 
 This bootstraps the monorepo with dependencies, builds, tests, and dev server verification.
 
-**Prerequisites:** Node.js >= 24, Git repository, available ports (5173, 6006)
+**Prerequisites:** Node.js >= 18 (v24 recommended for dev server), Git repository, available ports (5173, 6006)
 
 ## Development Workflow
 
