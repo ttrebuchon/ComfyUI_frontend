@@ -237,7 +237,7 @@ const adaptedAsset = computed(() => {
 })
 
 provide(MediaAssetKey, {
-  asset: toRef(() => adaptedAsset.value),
+  asset: toRef(() => asset),
   context: toRef(() => ({ type: assetType.value })),
   isVideoPlaying,
   showVideoControls

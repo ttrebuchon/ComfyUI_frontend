@@ -34,7 +34,7 @@ export type AssetContext = z.infer<typeof zAssetContextSchema>
 
 // Injection key for MediaAsset provide/inject pattern
 interface MediaAssetProviderValue {
-  asset: Ref<AssetMeta | undefined>
+  asset: Ref<AssetItem | undefined>
   context: Ref<AssetContext>
   isVideoPlaying: Ref<boolean>
   showVideoControls: Ref<boolean>
